@@ -1,4 +1,17 @@
 # This is comment
-print("kunal")
-print(2+2)
-print(2-2)
+
+print("alok")
+num = int(input("entre number"))
+
+class Student:
+    def dog(self):
+        print("kunal")
+
+s = Student()
+s.dog()
+
+print(2+3)
+print(4-3)
+
+
+
