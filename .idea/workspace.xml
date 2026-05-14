@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c4b5e473-9d08-4e88-a437-7c092cc253eb" name="Changes" comment="Lab001.py">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ex_12052026/Lab002.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/ex_12052026/Lab002.py" afterDir="false" />
-    </list>
+    <list default="true" id="c4b5e473-9d08-4e88-a437-7c092cc253eb" name="Changes" comment="Lab001.py" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -128,7 +125,31 @@
       <option name="project" value="LOCAL" />
       <updated>1778689351478</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Lab001.py">
+      <option name="closed" value="true" />
+      <created>1778740496891</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1778740496891</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Lab001.py">
+      <option name="closed" value="true" />
+      <created>1778740635081</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1778740635081</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Lab001.py">
+      <option name="closed" value="true" />
+      <created>1778740714024</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1778740714024</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
